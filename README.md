@@ -30,9 +30,4 @@ cd camX
 bash camX.sh
 ```
 
-### My Information
-
-**Youtube:** https://www.youtube.com/@AOHTechCybersecurity  
-**Website:** https://aohtech.netlify.app/  
-**Instagram:** https://www.instagram.com/ankit_com6  
-**Contact:** +91 9241140133 
+ 

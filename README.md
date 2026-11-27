@@ -25,7 +25,7 @@ apt-get -y install php openssh git wget
 ## Installing (Kali Linux/Termux):
 
 ```
-git clone https://github.com/ankitkumarAOHTech/camX
+https://github.com/cyberx488-creator/cyberx.git
 cd camX
 bash camX.sh
 ```

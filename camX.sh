@@ -1,5 +1,5 @@
 #!/bin/bash
-# camX v2.0
+# camx v2.0
 # Powered by AOH Tech
 
 # Windows compatibility check
